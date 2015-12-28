@@ -4,6 +4,7 @@ Os jogadores jogam uma marcação por vez, na lacuna que ainda não foi preenchi
 O objetivo é conseguir 3 círculos ou três xis em linha horizontal, vertical ou diagonal , e ao mesmo tempo, quando possível, impedir o adversário de ganhar na próxima jogada;
 
 O Jogo criado pelos alunos, possui três modos:
+
 1. Humano vs Humano
 
 2. Humano vs PC
