@@ -7,11 +7,17 @@ O Jogo criado pelos alunos, possui três modos:
 1. Humano vs Humano
 
 2. Humano vs PC
+
    Nível Fácil
+
    Nível Médio
+
    Nível Difícil
 
 3. PC vs PC
+
    Nível Fácil
+
    Nível Médio
+
    Nível Difícil
